@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 120 20% 98%;
+    --foreground: 140 25% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 140 25% 15%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 140 25% 15%;
+    --primary: 142 45% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 20% 94%;
+    --secondary-foreground: 140 25% 25%;
+    --muted: 140 15% 92%;
+    --muted-foreground: 140 10% 45%;
+    --accent: 80 55% 50%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 140 15% 85%;
+    --input: 140 15% 85%;
+    --ring: 142 45% 36%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 140 20% 8%;
+    --foreground: 120 15% 95%;
+    --card: 140 20% 12%;
+    --card-foreground: 120 15% 95%;
+    --popover: 140 20% 12%;
+    --popover-foreground: 120 15% 95%;
+    --primary: 142 45% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 140 15% 18%;
+    --secondary-foreground: 120 15% 90%;
+    --muted: 140 15% 20%;
+    --muted-foreground: 140 10% 60%;
+    --accent: 80 55% 55%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 140 15% 25%;
+    --input: 140 15% 25%;
+    --ring: 142 45% 45%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
