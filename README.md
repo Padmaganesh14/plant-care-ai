@@ -1,73 +1,119 @@
-# Welcome to your Lovable project
+Plant Care AI
 
-## Project info
+Plant Care AI is a web application built with React and TypeScript that helps users monitor and improve plant health using intelligent AI-driven tools.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+This project includes a modern frontend interface and connects to an AI backend (or external APIs) to provide plant care insights such as species identification, health analysis, and care recommendations.
 
-## How can I edit this code?
+Project Overview
 
-There are several ways of editing your application.
+Plant Care AI aims to simplify how users take care of their plants by:
 
-**Use Lovable**
+Identifying plant species
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Analyzing plant images for health issues
 
-Changes made via Lovable will be committed automatically to this repo.
+Providing intelligent care suggestions
 
-**Use your preferred IDE**
+Helping users keep track of plant needs
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+AI-based plant care apps can include features like plant identification, health diagnosis, watering reminders, and growth tracking using image recognition and machine learning models.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Tech Stack
 
-Follow these steps:
+Framework: React
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+Language: TypeScript
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Build Tool: Vite
 
-# Step 3: Install the necessary dependencies.
-npm i
+Styling: Tailwind CSS
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+UI Components: shadcn-ui (as defined in the project files)
+
+Deployment: Vercel (optional)
+
+Installation
+
+Clone the repository:
+
+git clone https://github.com/Padmaganesh14/plant-care-ai.git
+cd plant-care-ai
+
+
+Install dependencies:
+
+npm install
+
+Running the Project
+
+Start the development server:
+
 npm run dev
-```
 
-**Edit a file directly in GitHub**
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+The app will launch locally (usually at http://localhost:5173
+) and reload automatically on changes.
 
-**Use GitHub Codespaces**
+Available Scripts
+Script	Description
+npm run dev	Start development server
+npm run build	Create production build
+npm run preview	Preview production build
+Folder Structure
+plant-care-ai/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── styles/
+│   ├── App.tsx
+│   └── main.tsx
+├── .gitignore
+├── index.html
+├── package.json
+├── tailwind.config.ts
+├── tsconfig.json
+└── vite.config.ts
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Usage
 
-## What technologies are used for this project?
+Open the app in your browser after starting the development server.
 
-This project is built with:
+Use the plant upload / camera interface (if implemented) to analyze plant photos.
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+View plant species, health status, and care recommendations.
 
-## How can I deploy this project?
+Save or bookmark plants you want to monitor.
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+(If you integrate an AI backend for plant identification and care, be sure to include the backend setup here.)
 
-## Can I connect a custom domain to my Lovable project?
+Deployment
 
-Yes, you can!
+Deploy your app to Vercel, Netlify, or any static hosting provider:
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Push your repo to GitHub.
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Connect your GitHub repo to your hosting service.
+
+Set build command: npm run build and publish directory: dist/.
+
+Contributing
+
+Contributions are welcome:
+
+Fork the repository.
+
+Create a new branch.
+
+Make your improvements.
+
+Open a pull request.
+
+License
+
+This project is open source and available under the MIT License.
+
+Author
+
+Padma Ganesh
+GitHub: https://github.com/Padmaganesh14
